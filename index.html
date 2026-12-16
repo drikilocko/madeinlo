@@ -13,7 +13,8 @@
     <!-- CSS critique en ligne : le préloader se peint immédiatement (FCP rapide),
          sans attendre le téléchargement de style.css -->
     <style>
-        body { margin: 0; background: #f7f2e9; }
+        html { background: #fff; }
+        body { display: none !important; margin: 0; background: #fff; }
         #preloader { position: fixed; inset: 0; background: #000; display: flex; align-items: center; justify-content: center; z-index: 9999; }
         .preloader-line { width: min(240px, 56vw); height: 1px; background: rgba(255, 255, 255, 0.14); overflow: hidden; position: relative; }
         .preloader-line > span { position: absolute; top: 0; left: 0; height: 100%; width: 100%; background: #fff; transform: scaleX(0); transform-origin: left center; }
