@@ -6,6 +6,10 @@
     {
       "source": "/api/:route([a-z-]+)",
       "destination": "/api/router?__route=:route"
+    },
+    {
+      "source": "/(.*)",
+      "destination": "/maintenance.html"
     }
   ],
   "headers": [
